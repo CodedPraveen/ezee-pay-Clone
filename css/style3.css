@@ -1,0 +1,14 @@
+.aeps-service {
+  display: flex;
+}
+.img-width {
+  width: 50%;
+}
+
+.aeps > p {
+  display: flex;
+  justify-content: center;
+  font-size: 25px;
+  color: white;
+  font-weight: bold;
+}
