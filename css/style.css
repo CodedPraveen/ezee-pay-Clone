@@ -1658,3 +1658,9 @@ h4
   padding: 7px;
   margin: 7px 10px;
 }
+/* About page */
+.about-us-img {
+  width: 45%;
+  height: auto;
+  padding-top: 25px;
+}
