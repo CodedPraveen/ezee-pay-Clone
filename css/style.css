@@ -1,13 +1,21 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css");
 * {
   font-family: "Poppins", sans-serif;
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 html {
   scroll-behavior: smooth;
+  width: 100%;
 }
 body {
   padding-top: 60px;
+  width: 100%;
+}
+section {
+  scroll-margin-top: 110px; /* navbar height */
 }
 .gray-color {
   color: #58595b;
@@ -21,7 +29,11 @@ body {
 .text-uppercase {
   text-transform: uppercase;
 }
-.auto-margin1 {
+.font-bold {
+  font-weight: 700;
+}
+
+.auto-margin {
   margin: 10px 0px;
   font-weight: 800;
 }
@@ -105,11 +117,6 @@ nav {
     --fa: "\f107";
   }
 }
-.nav1 {
-  /* width: 190px;
-  height: 40px;
-  padding-right: 40px; */
-}
 
 .rightbar {
   display: flex;
@@ -152,12 +159,13 @@ nav {
 }
 .dropdown a {
   display: block;
+  width: 10vw;
   color: black;
   text-decoration: none;
   padding: 10px 15px;
 }
 
-.dropdown .content {
+.dropdown .service-feature {
   display: none;
   position: absolute;
   top: 100%;
@@ -167,12 +175,12 @@ nav {
   box-shadow: 2px 2px 5px 0px rgba(0, 0, 0, 0.2);
   z-index: 1;
 }
-.dropdown:hover .content {
+.dropdown:hover .service-feature {
   display: block;
 }
 
 .dropdown a:hover {
-  background-color: hsl(0, 100%, 72%);
+  background-color: #fd6101;
   color: white;
 }
 
@@ -187,7 +195,7 @@ nav {
   overflow: hidden;
   z-index: 2;
   /* top: 80px; */
-  padding-bottom: 100px;
+  /* padding-bottom: 100px; */
 }
 
 .track12 {
@@ -205,6 +213,10 @@ nav {
   place-items: center;
   font-size: 42px;
   font-weight: 700;
+}
+
+.thar-pay-mainBG {
+  object-fit: cover;
 }
 
 /* arrows */
@@ -467,6 +479,49 @@ nav {
 
 /* Overview end */
 
+/* Tharpay feature container start */
+
+.main-container > p {
+  display: flex;
+  justify-content: center;
+  font-size: 25px;
+  color: #58595b;
+  font-weight: bold;
+  margin-top: 20px;
+  padding-top: 20px;
+}
+
+.service-Sec {
+  display: flex;
+  margin-top: 20px;
+}
+.img-width {
+  width: 35%;
+}
+
+.p-left {
+  padding-left: 100px;
+}
+.p-right {
+  padding-right: 100px;
+}
+.p-10 {
+  padding: 15px;
+}
+.ser-p {
+  line-height: 1.9;
+  word-spacing: 2px;
+  letter-spacing: 0.4px;
+  text-wrap: pretty;
+}
+.bene-service {
+  padding-left: 80px;
+  padding-right: 50px;
+  font-weight: 500;
+}
+
+/* Tharpay feature container en*/
+
 /* service start section 3*/
 
 .containerone {
@@ -565,7 +620,7 @@ nav {
 .counter-container i,
 .counter-cotainer i {
   font-size: 34px;
-  color: var(--accent);
+  color: #303289;
   margin: 6px 0 4px 0;
   height: 56px;
   display: flex;
@@ -575,7 +630,7 @@ nav {
 .counter {
   font-size: 30px;
   font-weight: 700;
-  color: var(--accent);
+  color: #303289;
   margin: 4px 0;
   min-height: 40px;
   line-height: 1;
@@ -866,6 +921,69 @@ h6 {
 }
 
 /* section 5 end */
+
+/* Tabs style section start */
+.tabs-wrapper {
+  padding-top: 40px;
+  max-width: fit-content;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* hide radio buttons */
+input[type="radio"] {
+  display: none;
+}
+
+/* tabs container */
+.tabs {
+  display: flex;
+  background: #1f2a7c;
+  padding: 6px;
+  border-radius: 6px;
+  gap: 1px;
+  width: auto;
+  justify-content: center;
+  max-width: fit-content;
+  margin: 0 auto;
+}
+
+/* tab button */
+.tab {
+  padding: 12px 18px;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* active tab */
+#tab1:checked ~ .tabs label[for="tab1"],
+#tab2:checked ~ .tabs label[for="tab2"],
+#tab3:checked ~ .tabs label[for="tab3"],
+#tab4:checked ~ .tabs label[for="tab4"],
+#tab5:checked ~ .tabs label[for="tab5"] {
+  background: #ff6a00;
+}
+
+/* content */
+.contents .content {
+  display: none;
+  padding-bottom: 40px;
+}
+
+/* show active content */
+#tab1:checked ~ .contents .c1,
+#tab2:checked ~ .contents .c2,
+#tab3:checked ~ .contents .c3,
+#tab4:checked ~ .contents .c4,
+#tab5:checked ~ .contents .c5 {
+  display: block;
+}
+
+/* Tabs style section end */
 
 /* section 6 why join us */
 
