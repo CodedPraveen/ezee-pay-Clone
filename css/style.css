@@ -16,6 +16,7 @@ body {
 }
 section {
   scroll-margin-top: 110px; /* navbar height */
+  width: 100%;
 }
 .gray-color {
   color: #58595b;
@@ -495,6 +496,12 @@ nav {
   display: flex;
   margin-top: 20px;
 }
+.service-Sec1 {
+  background-color: #f8f8f8;
+}
+.service-Sec2 {
+  background-color: #f5f4f9;
+}
 .img-width {
   width: 35%;
 }
@@ -923,6 +930,13 @@ h6 {
 /* section 5 end */
 
 /* Tabs style section start */
+
+.title {
+  display: flex;
+  justify-content: center;
+  padding-top: 15px;
+}
+
 .tabs-wrapper {
   padding-top: 40px;
   max-width: fit-content;
@@ -950,7 +964,6 @@ input[type="radio"] {
   margin: 0 auto;
 }
 
-/* tab button */
 .tab {
   padding: 12px 18px;
   color: #fff;
@@ -1264,6 +1277,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 30px;
 }
 
 .cust-expi-0 {
@@ -1350,6 +1364,168 @@ a {
 }
 
 /* Section 8 "Users Testimonials" end */
+
+/* Tharpay Contact page start */
+
+.outer-contact {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  width: 100%;
+  height: 75vh;
+  margin: 30px 0;
+}
+
+.contact-1 {
+  width: 35vw;
+  height: auto;
+  position: relative;
+  max-width: 45%;
+  line-height: 1.6;
+}
+.contact-2 {
+  height: 70vh;
+  width: 25vw;
+  position: relative;
+  max-width: 45%;
+  line-height: 1.6;
+  /* flex: 1; */
+  /* width: fit-content; */
+}
+
+.contact-2 iframe {
+  position: relative;
+  border: none;
+  border-radius: 12px;
+  width: 100%;
+  height: 100%;
+}
+
+.address {
+  font-style: normal;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.card a {
+  color: 0.2563eb;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+.contact > * {
+  font-size: 20px;
+}
+
+.contact-form {
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+}
+
+.contact-form h1 {
+  margin-bottom: 5px;
+}
+
+.contact-form p {
+  color: 0.555;
+  margin-bottom: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.field label {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.field input,
+.field textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: 0.2563eb;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #1e40af;
+}
+
+.outer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+  padding-bottom: 35px;
+}
+.card {
+  width: 45%;
+  border: 2px solid #ccc;
+  box-shadow: 0px 0px 50px 20px rgba(25, 0, 255, 0.1);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  text-align: center;
+}
+.helpdesk {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.card h1,
+.card h2,
+.card h3,
+.card h4,
+.card h5,
+.card h6 {
+  display: block;
+  margin: 0;
+}
+
+.inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 3px 0;
+}
+
+.inline-span {
+  font-weight: 600;
+}
+
+/* Tharpay Contact page end */
 
 /* Section 9 "our landing partners start */
 
@@ -1557,7 +1733,11 @@ h4
   background-color: #fd6101;
   color: white;
   font-size: 19px;
-  padding: 14px 20px;
+  width: 60%;
+  display: flex;
+  height: 46px;
+  justify-content: center;
+  align-items: center;
   border-radius: 6px;
 }
 
