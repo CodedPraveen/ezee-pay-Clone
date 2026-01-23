@@ -1,12 +1,24 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css");
 * {
   font-family: "Poppins", sans-serif;
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+}
+body {
+  padding-top: 60px;
+  width: 100%;
+}
+section {
+  scroll-margin-top: 110px; /* navbar height */
+  width: 100%;
 }
 .gray-color {
-  color: #58595b;
-}
-.gray-color1 {
   color: #58595b;
 }
 .orange-color {
@@ -18,7 +30,11 @@
 .text-uppercase {
   text-transform: uppercase;
 }
-.auto-margin1 {
+.font-bold {
+  font-weight: 700;
+}
+
+.auto-margin {
   margin: 10px 0px;
   font-weight: 800;
 }
@@ -64,7 +80,17 @@
 
 /* navbar start */
 
+nav {
+  width: 100vw;
+  height: auto;
+  position: fixed;
+  z-index: 10;
+  top: 0px;
+  /* right: 20px; */
+}
+
 .nav {
+  top: 1120px;
   display: flex;
   justify-content: space-around;
 }
@@ -75,9 +101,9 @@
   position: relative;
   align-items: center;
   justify-content: space-around;
-  margin: 8px 10px;
-  padding: 10px 40px;
+  padding: 20px 60px;
   background-color: rgb(255, 255, 255);
+  width: 100%;
 }
 
 .navbar {
@@ -92,11 +118,7 @@
     --fa: "\f107";
   }
 }
-.nav1 {
-  width: 250px;
-  height: 35px;
-  padding-right: 40px;
-}
+
 .rightbar {
   display: flex;
   justify-content: center;
@@ -115,7 +137,6 @@
 .navright:hover {
   background-color: #303289;
 }
-/* Main code here */
 
 .dropdown {
   display: inline-block;
@@ -139,12 +160,13 @@
 }
 .dropdown a {
   display: block;
+  width: 10vw;
   color: black;
   text-decoration: none;
   padding: 10px 15px;
 }
 
-.dropdown .content {
+.dropdown .service-feature {
   display: none;
   position: absolute;
   top: 100%;
@@ -152,28 +174,29 @@
   background-color: hsla(0, 0%, 93%, 1);
   min-width: 140px;
   box-shadow: 2px 2px 5px 0px rgba(0, 0, 0, 0.2);
-  z-index: 9999;
+  z-index: 1;
 }
-.dropdown:hover .content {
+.dropdown:hover .service-feature {
   display: block;
 }
 
 .dropdown a:hover {
-  background-color: hsl(0, 100%, 72%);
+  background-color: #fd6101;
   color: white;
 }
 
 /* nav is complete */
 
-/* Homebanner start / section 1
+/* Homebanner start / section 1 */
 
-
-/* FULL SCREEN */
 .carousel12 {
-  width: 100%;
+  width: 99vw;
   height: 100%;
   position: relative;
   overflow: hidden;
+  z-index: 2;
+  /* top: 80px; */
+  /* padding-bottom: 100px; */
 }
 
 .track12 {
@@ -184,12 +207,17 @@
 }
 
 .slide12 {
+  overflow: hidden;
   min-width: 100%;
   height: 100%;
   display: grid;
   place-items: center;
   font-size: 42px;
   font-weight: 700;
+}
+
+.thar-pay-mainBG {
+  object-fit: cover;
 }
 
 /* arrows */
@@ -223,7 +251,8 @@
 /* dots */
 .dot-wrap {
   position: absolute;
-  bottom: 24px;
+  /* top: 150px; */
+  bottom: 154px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -451,6 +480,55 @@
 
 /* Overview end */
 
+/* Tharpay feature container start */
+
+.main-container > p {
+  display: flex;
+  justify-content: center;
+  font-size: 25px;
+  color: #58595b;
+  font-weight: bold;
+  margin-top: 20px;
+  padding-top: 20px;
+}
+
+.service-Sec {
+  display: flex;
+  margin-top: 20px;
+}
+.service-Sec1 {
+  background-color: #f8f8f8;
+}
+.service-Sec2 {
+  background-color: #f5f4f9;
+}
+.img-width {
+  width: 35%;
+}
+
+.p-left {
+  padding-left: 100px;
+}
+.p-right {
+  padding-right: 100px;
+}
+.p-10 {
+  padding: 15px;
+}
+.ser-p {
+  line-height: 1.9;
+  word-spacing: 2px;
+  letter-spacing: 0.4px;
+  text-wrap: pretty;
+}
+.bene-service {
+  padding-left: 80px;
+  padding-right: 50px;
+  font-weight: 500;
+}
+
+/* Tharpay feature container en*/
+
 /* service start section 3*/
 
 .containerone {
@@ -549,7 +627,7 @@
 .counter-container i,
 .counter-cotainer i {
   font-size: 34px;
-  color: var(--accent);
+  color: #303289;
   margin: 6px 0 4px 0;
   height: 56px;
   display: flex;
@@ -559,7 +637,7 @@
 .counter {
   font-size: 30px;
   font-weight: 700;
-  color: var(--accent);
+  color: #303289;
   margin: 4px 0;
   min-height: 40px;
   line-height: 1;
@@ -770,12 +848,12 @@ a {
   outline: none;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+ h1,
+ h2,
+ h3,
+ h4,
+ h5,
+ h6 {
   color: #58595b;
   font-family: "Poppins", sans-serif;
   font-weight: 700;
@@ -850,6 +928,75 @@ h6 {
 }
 
 /* section 5 end */
+
+/* Tabs style section start */
+
+.title {
+  display: flex;
+  justify-content: center;
+  padding-top: 15px;
+}
+
+.tabs-wrapper {
+  padding-top: 40px;
+  max-width: fit-content;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* hide radio buttons */
+input[type="radio"] {
+  display: none;
+}
+
+/* tabs container */
+.tabs {
+  display: flex;
+  background: #1f2a7c;
+  padding: 6px;
+  border-radius: 6px;
+  gap: 1px;
+  width: auto;
+  justify-content: center;
+  max-width: fit-content;
+  margin: 0 auto;
+}
+
+.tab {
+  padding: 12px 18px;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* active tab */
+#tab1:checked ~ .tabs label[for="tab1"],
+#tab2:checked ~ .tabs label[for="tab2"],
+#tab3:checked ~ .tabs label[for="tab3"],
+#tab4:checked ~ .tabs label[for="tab4"],
+#tab5:checked ~ .tabs label[for="tab5"] {
+  background: #ff6a00;
+}
+
+/* content */
+.contents .content {
+  display: none;
+  padding-bottom: 40px;
+}
+
+/* show active content */
+#tab1:checked ~ .contents .c1,
+#tab2:checked ~ .contents .c2,
+#tab3:checked ~ .contents .c3,
+#tab4:checked ~ .contents .c4,
+#tab5:checked ~ .contents .c5 {
+  display: block;
+}
+
+/* Tabs style section end */
 
 /* section 6 why join us */
 
@@ -1130,6 +1277,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 30px;
 }
 
 .cust-expi-0 {
@@ -1216,6 +1364,168 @@ a {
 }
 
 /* Section 8 "Users Testimonials" end */
+
+/* Tharpay Contact page start */
+
+.outer-contact {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  width: 100%;
+  height: 75vh;
+  margin: 30px 0;
+}
+
+.contact-1 {
+  width: 35vw;
+  height: auto;
+  position: relative;
+  max-width: 45%;
+  line-height: 1.6;
+}
+.contact-2 {
+  height: 70vh;
+  width: 25vw;
+  position: relative;
+  max-width: 45%;
+  line-height: 1.6;
+  /* flex: 1; */
+  /* width: fit-content; */
+}
+
+.contact-2 iframe {
+  position: relative;
+  border: none;
+  border-radius: 12px;
+  width: 100%;
+  height: 100%;
+}
+
+.address {
+  font-style: normal;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.card a {
+  color: 0.2563eb;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+.contact > * {
+  font-size: 20px;
+}
+
+.contact-form {
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+}
+
+.contact-form h1 {
+  margin-bottom: 5px;
+}
+
+.contact-form p {
+  color: 0.555;
+  margin-bottom: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.field label {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.field input,
+.field textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: 0.2563eb;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #1e40af;
+}
+
+.outer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+  padding-bottom: 35px;
+}
+.card {
+  width: 45%;
+  border: 2px solid #ccc;
+  box-shadow: 0px 0px 50px 20px rgba(25, 0, 255, 0.1);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  text-align: center;
+}
+.helpdesk {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.card h1,
+.card h2,
+.card h3,
+.card h4,
+.card h5,
+.card h6 {
+  display: block;
+  margin: 0;
+}
+
+.inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 3px 0;
+}
+
+.inline-span {
+  font-weight: 600;
+}
+
+/* Tharpay Contact page end */
 
 /* Section 9 "our landing partners start */
 
@@ -1423,7 +1733,11 @@ h4
   background-color: #fd6101;
   color: white;
   font-size: 19px;
-  padding: 14px 20px;
+  width: 60%;
+  display: flex;
+  height: 46px;
+  justify-content: center;
+  align-items: center;
   border-radius: 6px;
 }
 
@@ -1518,9 +1832,15 @@ h4
   text-align: center;
   line-height: 32px;
   position: fixed;
-  z-index: 999999;
+  z-index: 99;
   bottom: 20px;
   right: 15px;
   padding: 7px;
   margin: 7px 10px;
+}
+/* About page */
+.about-us-img {
+  width: 45%;
+  height: auto;
+  padding-top: 25px;
 }
