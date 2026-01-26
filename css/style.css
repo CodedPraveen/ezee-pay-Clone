@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
-@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css");
+/* @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"); */
 * {
   font-family: "Poppins", sans-serif;
   box-sizing: border-box;
@@ -17,6 +17,9 @@ body {
 section {
   scroll-margin-top: 110px; /* navbar height */
   width: 100%;
+}
+li {
+  list-style: none;
 }
 .gray-color {
   color: #58595b;
@@ -91,8 +94,18 @@ nav {
 
 .nav {
   top: 1120px;
+}
+.helpline h3,
+.helpline {
   display: flex;
-  justify-content: space-around;
+  justify-content: center;
+  align-items: center;
+  background-color: #27297e;
+  color: white;
+  font-size: 14px;
+  height: 30px;
+  word-spacing: 5px;
+  letter-spacing: 1px;
 }
 .container {
   margin-top: 0px;
@@ -848,12 +861,12 @@ a {
   outline: none;
 }
 
- h1,
- h2,
- h3,
- h4,
- h5,
- h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: #58595b;
   font-family: "Poppins", sans-serif;
   font-weight: 700;
@@ -1372,7 +1385,7 @@ a {
   justify-content: center;
   align-items: start;
   width: 100%;
-  height: 75vh;
+  /* height: 75vh; */
   margin: 30px 0;
 }
 
@@ -1687,6 +1700,7 @@ h4
   display: grid;
   grid-template-columns: 25% 25% 18% 32%;
   justify-content: center;
+  height: 222px;
 }
 
 .row-1 {
@@ -1796,22 +1810,36 @@ h4
   justify-content: center;
   align-items: center;
 }
+.social i {
+  font-size: 28px;
+  margin: 0 20px;
+  color: #555;
+  transition: 0.3s;
+}
+
+.social i:hover {
+  transform: scale(1.2);
+}
 
 /* Footer end */
 
 .devide {
   display: flex;
   margin: 28px 0;
+  justify-content: space-around;
 }
 .de-one {
-  padding-left: 130px;
+  position: relative;
+  left: -138px;
   font-size: 14px;
   display: flex;
   align-items: center;
 }
 
 .de-to {
-  width: 725px;
+  /* width: 725px; */
+  position: relative;
+  left: 20px;
 }
 
 .img-last {
