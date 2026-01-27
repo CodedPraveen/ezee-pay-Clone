@@ -25,10 +25,10 @@ li {
   color: #58595b;
 }
 .orange-color {
-  color: #fd6101;
+  color: #f27071;
 }
 .blue-color {
-  color: #303289;
+  color: #2850a0;
 }
 .text-uppercase {
   text-transform: uppercase;
@@ -36,7 +36,9 @@ li {
 .font-bold {
   font-weight: 700;
 }
-
+.font-size {
+  font-size: 16px;
+}
 .auto-margin {
   margin: 10px 0px;
   font-weight: 800;
@@ -69,12 +71,12 @@ li {
   margin-right: 20px;
   height: 40px;
   width: 155px;
-  background-color: #fd6101;
+  background-color: #f27071;
   border-radius: 25px;
 }
 
 .heading-all {
-  color: #303289;
+  color: #2850a0;
   background-color: rgba(48, 50, 137, 0.1);
   border-radius: 45px;
   padding: 13px 20px;
@@ -140,7 +142,7 @@ nav {
 .navright {
   border-radius: 25px;
   color: white;
-  background-color: #fd6101;
+  background-color: #ff6e67;
   font-size: 15px;
   padding: 12px 24px;
   margin: 0px 16px;
@@ -148,7 +150,7 @@ nav {
   text-decoration: none;
 }
 .navright:hover {
-  background-color: #303289;
+  background-color: #2850a0;
 }
 
 .dropdown {
@@ -194,7 +196,7 @@ nav {
 }
 
 .dropdown a:hover {
-  background-color: #fd6101;
+  background-color: #ff6e67;
   color: white;
 }
 
@@ -244,7 +246,7 @@ nav {
   display: grid;
   place-items: center;
   font-size: 28px;
-  background: #fd6101;
+  background: #ff6e67;
   border: 1px solid rgba(255, 255, 255, 0.2);
   cursor: pointer;
   color: white;
@@ -386,18 +388,18 @@ nav {
   justify-content: center;
   width: 178px;
   height: 48px;
-  background-color: #303289;
+  background-color: #2850a0;
   padding: 10px;
   text-align: center;
   color: white;
 }
 .linedownload1:hover {
-  background-color: #fd6101;
+  background-color: #ff6e67;
 }
 .linedownload2 {
   width: 146px;
   height: 48px;
-  background-color: #fd6101;
+  background-color: #ff6e67;
   padding: 10px;
   color: white;
 }
@@ -415,7 +417,7 @@ nav {
   justify-content: center;
   align-items: center;
   background-color: rgba(48, 50, 137, 0.1);
-  color: #303289;
+  color: #2850a0;
   height: 45px;
   width: 125px;
   border-radius: 25px;
@@ -469,11 +471,11 @@ nav {
   gap: 23px;
   font-size: 40px;
   font-weight: bolder;
-  color: #303289;
+  color: #2850a0;
 }
 
 .oneapp :last-child {
-  color: #fd6101;
+  color: #ff6e67;
 }
 
 .pone {
@@ -499,10 +501,9 @@ nav {
   display: flex;
   justify-content: center;
   font-size: 25px;
-  color: #58595b;
+  color: #f27071;
   font-weight: bold;
-  margin-top: 20px;
-  padding-top: 20px;
+  padding-top: 15px;
 }
 
 .service-Sec {
@@ -556,10 +557,10 @@ nav {
   flex-direction: row;
   flex-wrap: wrap;
   list-style: none;
-  /* background-color: #303289; */
+  /* background-color: #2850a0; */
   border-radius: 5px;
   border: none;
-  /* border-bottom: #fd6101 4px solid; */
+  /* border-bottom: #ff6e67 4px solid; */
   font-weight: 500;
   font-size: large;
   width: 85%;
@@ -597,7 +598,7 @@ nav {
   padding: 10px 0px;
 }
 .a1 {
-  background-color: #fd6101;
+  background-color: #ff6e67;
   padding: 15px 30px 15px 20px;
   margin: 10px;
   border-radius: 35px;
@@ -605,7 +606,7 @@ nav {
   color: white;
 }
 .a2 {
-  background-color: #fd6101;
+  background-color: #ff6e67;
   padding: 15px 30px 15px 20px;
   margin: 10px;
   border-radius: 35px;
@@ -640,7 +641,7 @@ nav {
 .counter-container i,
 .counter-cotainer i {
   font-size: 34px;
-  color: #303289;
+  color: #2850a0;
   margin: 6px 0 4px 0;
   height: 56px;
   display: flex;
@@ -650,7 +651,7 @@ nav {
 .counter {
   font-size: 30px;
   font-weight: 700;
-  color: #303289;
+  color: #2850a0;
   margin: 4px 0;
   min-height: 40px;
   line-height: 1;
@@ -669,6 +670,7 @@ nav {
   display: block;
 }
 /* Make the number and label stack consistent so they appear in 'queue' */
+.p-14,
 .counter-container,
 .counter-cotainer {
   padding-top: 14px;
@@ -713,12 +715,12 @@ nav {
   display: flex;
   justify-content: center;
   align-items: center;
-  color: #303289;
+  color: #2850a0;
 }
 
 .bank_neo {
   border-radius: 5px;
-  border: 1px solid #fd6101;
+  border: 1px solid #ff6e67;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -747,7 +749,6 @@ nav {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  margin: 30px 0px;
   width: 94%;
 }
 .bank_serv > span {
@@ -942,7 +943,7 @@ h6 {
 
 /* section 5 end */
 
-/* Tabs style section start */
+/* BBPS section start */
 
 .title {
   display: flex;
@@ -967,7 +968,7 @@ input[type="radio"] {
 /* tabs container */
 .tabs {
   display: flex;
-  background: #1f2a7c;
+  background: #2850a0;
   padding: 6px;
   border-radius: 6px;
   gap: 1px;
@@ -1009,7 +1010,7 @@ input[type="radio"] {
   display: block;
 }
 
-/* Tabs style section end */
+/* BBPS section end */
 
 /* section 6 why join us */
 
@@ -1185,7 +1186,7 @@ input[type="radio"] {
   font-size: 14px;
   font-weight: 400;
   border-radius: 25px;
-  color: #303289;
+  color: #2850a0;
 }
 .pt-1 :last-child {
   font-size: 40px;
@@ -1227,7 +1228,7 @@ input[type="radio"] {
 }
 
 .agent-catagi ul li a:hover {
-  color: #fd6101;
+  color: #ff6e67;
 }
 
 ul {
@@ -1280,7 +1281,7 @@ a {
   padding-top: 45px;
 }
 .heading p {
-  color: #303289;
+  color: #2850a0;
   background-color: rgba(48, 50, 137, 0.1);
   border-radius: 45px;
   padding: 13px 20px;
@@ -1667,7 +1668,7 @@ h4
 }
 
 .input-2 {
-  background: #303289;
+  background: #2850a0;
   color: white;
   width: 158px;
   height: 60px;
@@ -1744,7 +1745,7 @@ h4
 }
 
 .btn-1 {
-  background-color: #fd6101;
+  background-color: #ff6e67;
   color: white;
   font-size: 19px;
   width: 60%;
@@ -1810,13 +1811,46 @@ h4
   justify-content: center;
   align-items: center;
 }
+.social ul {
+  padding-top: 20px;
+  display: flex;
+}
 .social i {
   font-size: 28px;
   margin: 0 20px;
   color: #555;
   transition: 0.3s;
 }
-
+.insta-logo i {
+  color: #db3d67;
+}
+.insta-logo i:hover {
+  color: #ee2a7b;
+}
+.fb-logo i {
+  color: #1877f2;
+}
+.fb-logo i:hover {
+  color: #1877f2;
+}
+.yt-logo i {
+  color: #ff0000;
+}
+.yt-logo i:hover {
+  color: #ff0000;
+}
+.X-logo i {
+  color: #000000;
+}
+.X-logo i:hover {
+  color: #000000;
+}
+.whatsApp-logo i {
+  color: #25d366;
+}
+.whatsApp-logo i:hover {
+  color: #00f058;
+}
 .social i:hover {
   transform: scale(1.2);
 }
@@ -1852,7 +1886,7 @@ h4
   height: 36px;
   border-radius: 4px;
   font-size: 24px;
-  background: #fd6101;
+  background: #ff6e67;
   color: #fff;
   display: flex;
   align-items: center;

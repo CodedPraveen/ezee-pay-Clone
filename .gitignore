@@ -2,4 +2,5 @@ node_modules/
 .env
 dist/
 build/
-sam.html/
+sam.html
+sam.js

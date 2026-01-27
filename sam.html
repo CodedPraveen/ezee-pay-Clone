@@ -6,99 +6,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Feedback Form with map</title>
     <link rel="stylesheet" href="/css/style2.css">
-    <!-- <link rel="stylesheet" href="/css/style.css"> -->
+    <link rel="stylesheet" href="/css/style3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   </head>
 
   <body>
 
     <section>
-      <div class="outer-contact">
-
-        <div class="contact contact-1">
-          <div class="contact-form">
-            <h1>Contact Us</h1>
-            <p>Drop your details, we’ll get back to you.</p>
-
-            <form>
-              <div class="field">
-                <inline-span>Full Name</inline-span>
-                <input type="text" placeholder="Enter your name" required />
-              </div>
-
-              <div class="field">
-                <inline-span>Email</inline-span>
-                <input type="email" placeholder="Enter your email" required />
-              </div>
-
-              <div class="field">
-                <inline-span>Phone</inline-span>
-                <input type="tel" placeholder="Enter your phone number" />
-              </div>
-
-              <div class="field">
-                <inline-span>Message</inline-span>
-                <textarea rows="4" placeholder="Type your message..." required></textarea>
-              </div>
-
-              <button type="submit">Send Message</button>
-            </form>
-          </div>
-
-        </div>
-
-        <div class="contact contact-2 ">
-          <!-- <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1804.9624317042721!2d71.435221166399!3d25.20575625112685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3944f63693952ab7%3A0xcf00fd68ce0718d7!2sThar%20Business%20Solutions%20Pvt%20Ltd!5e0!3m2!1sen!2sin!4v1768983053758!5m2!1sen!2sin"
-            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"></iframe> -->
-        </div>
-
+      <!-- Floating Button -->
+      <div id="wa-button" onclick="toggleChat()">
+        <img src="/img1/svg_2026/whatsapp.svg" alt="WhatsApp">
       </div>
-    </section>
 
-    <section>
-      <div class="outer-card">
-        <h1 class="helpdesk">Helpdesk</h1>
-        <div class="card-wrapper">
-          <div class="card">
-
-            <img width="170" height="auto" src="/img1/svg_2026/address.svg" alt="Location - ">
-            <address class="address">
-              <strong>Registered Office Address:</strong><br />
-              Thar Business Solutions Pvt. Ltd. (TharPay)<br />
-              Medical Road, Subhash Nagar, Dhorimana,<br />
-              Barmer, Rajasthan – 344704, India
-            </address>
-
-            <p class="inline">
-              <span class="inline-span">Website:</span>
-              <a href="https://www.tharpay.com" target="_blank">www.tharpay.com</a>
-            </p>
-
-          </div>
-          <br>
-          <div class="card">
-            <img width="170" height="auto" src="/img1/svg_2026/mail.svg" alt="mail - ">
-
-            <h2>Email: </h2>
-            <p class="inline">
-              <span class="inline-span">For inquiry:</span>
-              <a href="mailto:info@tharpay.com">info@tharpay.com</a>
-            </p>
-
-            <p class="inline">
-              <span class="inline-span">For support:</span>
-              <a href="mailto:support@tharpay.com">support@tharpay.com</a>
-            </p>
-            <p class="inline">
-              <span class="inline-span">Customer Helpline:</span>
-              <a href="tel:+917976683350">+91 7976683350</a>
-            </p>
-          </div>
+      <!-- Custom Chat Popup -->
+      <div id="wa-popup">
+        <div class="wa-header">
+          <strong>Chat with Us</strong>
+          <span onclick="toggleChat()" style="cursor:pointer;">&times;</span>
+        </div>
+        <div class="wa-body">
+          <p>Hi! How can we help you today?</p>
+          <a href="https://wa.me/+918078631310" target="_blank" class="wa-send-btn">
+            Start Chat
+          </a>
         </div>
       </div>
-    </section>
 
+    </section>
+    <script src="/js/sam.js"></script>
   </body>
 
 </html>
