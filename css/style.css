@@ -444,7 +444,7 @@ nav {
 } */
 
 .firstimage {
-  width: 10vw;
+  width: 12vw;
   grid-row: 1/2;
   grid-column: 1/2;
 }
